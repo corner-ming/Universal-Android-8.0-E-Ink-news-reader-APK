@@ -32,7 +32,7 @@
 
 ### 聲明
 本程式由 **AI 協助撰寫與編譯**，以開源方式分享。新聞內容來自各媒體公開 RSS 與網頁，版權歸原媒體所有；請自行評估使用風險。
-
+本專案僅為個人端 RSS 閱讀工具，不儲存或轉載任何新聞內容；如媒體權利人希望將預設 RSS 來源移除，請透過 GitHub Issue 聯繫，將立即配合處理。
 ---
 
 ## English
@@ -63,6 +63,7 @@ The signed APK will be generated at `build/eink-news.apk`.
 
 ### Disclaimer
 This app was **developed and compiled with AI assistance** and shared as open source. All news content belongs to its respective publishers. Use at your own discretion.
+This project is a free, open-source, client-side RSS reader for personal use only. It does not host, redistribute, or monetize any news content—all articles are fetched directly by the user's device from publicly available RSS feeds and web pages, with original attribution and source links preserved. If you are a publisher or rights holder and would like your feed removed from the default preset list, please open a GitHub Issue and it will be removed promptly.
 
 ---
 
